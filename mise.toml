@@ -5,7 +5,7 @@ minimum_release_age = "24h"
 buf = "1.75.0"
 bun = "1.4.5"
 node = "26.14.0"
-"npm:rulesync" = "43.18.1"
+"npm:rulesync" = "46.0.0"
 
 [tasks.bootstrap]
 run = [{ task = "rulesync" }]
