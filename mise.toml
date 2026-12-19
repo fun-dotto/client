@@ -3,7 +3,7 @@ minimum_release_age = "24h"
 
 [tools]
 buf = "1.76.0"
-bun = "1.4.5"
+bun = "1.5.0"
 node = "26.15.1"
 "npm:rulesync" = "50.0.0"
 
